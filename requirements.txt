@@ -1,0 +1,22 @@
+# The evaluation framework: metrics, test cases and the "deepeval" command
+deepeval==4.3.7
+
+# Runs our tests (deepeval is built on top of pytest)
+pytest==9.2.0
+
+# Sends HTTP calls to the chatbot we are testing
+requests==2.34.2
+
+# Loads settings from the .env file
+python-dotenv==1.2.4
+
+# Lets DeepEval use a local Ollama model as the judge (optional)
+ollama==0.6.5
+# DeepEval needs this on Windows to save its results safely
+pywin32==312; sys_platform == "win32"
+
+# Creates the HTML test report
+pytest-html==4.2.0
+
+# Reads Excel (.xlsx) files
+openpyxl==3.1.5

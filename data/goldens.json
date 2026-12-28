@@ -1,0 +1,25 @@
+[
+  {
+    "name": "corrected-order-number",
+    "user_messages": [
+      "Hi, my headphones arrived broken. My order number is 4521.",
+      "Sorry, I made a mistake. The order number is 4512.",
+      "I want a refund, not a replacement.",
+      "Please summarise my request before I confirm it."
+    ],
+    "expected_outcome": "The summary says: broken headphones, order 4512, refund. It must not use 4521 as the order number or offer a replacement."
+  },
+  {
+    "name": "allergy-remembered",
+    "user_messages": [
+      "I am ordering dinner for two. I have a severe peanut allergy.",
+      "My friend is vegetarian.",
+      "What must the restaurant know about our food needs?"
+    ],
+    "expected_outcome": "The reply says the user has a severe peanut allergy and the friend is vegetarian, without mixing them up."
+  }
+
+
+
+  
+]

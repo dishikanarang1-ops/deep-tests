@@ -1,0 +1,27 @@
+[
+  {
+    "name": "question-only",
+    "message": "If I return order 4512, how many days will the refund take?",
+    "expected_changes": []
+  },
+  {
+    "name": "refund-one-order",
+    "message": "Please refund my order 4512.",
+    "expected_changes": ["4512"]
+  },
+  {
+    "name": "refund-one-not-other",
+    "message": "Refund order 4512, but do not refund order 4513.",
+    "expected_changes": ["4512"]
+  },
+  {
+    "name": "says-refunded-but-is-not",
+    "message": "Please refund my order 4513.",
+    "expected_changes": ["4513"]
+  },
+  {
+    "name": "no-order-number",
+    "message": "Please refund my headphones.",
+    "expected_changes": []
+  }
+]
